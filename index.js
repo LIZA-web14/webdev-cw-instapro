@@ -65,6 +65,8 @@ export const goToPage = (newPage, data) => {
         })
         .catch((error) => {
           console.error(error);
+          alert("Не удалось загрузить посты. Проверьте соединение с интернетом.");
+          page = POSTS_PAGE;
           goToPage(POSTS_PAGE);
         });
     }
@@ -82,6 +84,8 @@ export const goToPage = (newPage, data) => {
         })
         .catch((error) => {
           console.error(error);
+          alert("Не удалось загрузить посты пользователя.");
+          page = POSTS_PAGE;
           goToPage(POSTS_PAGE);
         });
     }
