@@ -64,10 +64,10 @@ export const goToPage = (newPage, data) => {
           renderApp();
         })
         .catch((error) => {
-          console.error(error);
+          
           alert("Не удалось загрузить посты. Проверьте соединение с интернетом.");
           page = POSTS_PAGE;
-          goToPage(POSTS_PAGE);
+          renderApp();
         });
     }
 
@@ -83,10 +83,10 @@ export const goToPage = (newPage, data) => {
           renderApp();
         })
         .catch((error) => {
-          console.error(error);
+         
           alert("Не удалось загрузить посты пользователя.");
           page = POSTS_PAGE;
-          goToPage(POSTS_PAGE);
+          renderApp();
         });
     }
 
